@@ -1,12 +1,4 @@
 # EzQmind — AI Web, AI Agent Builder
-
-**EzQmind** membangun AI Website, agent AI, dan aplikasi custom untuk bisnis:
-aplikasi yang dibangun mengikuti cara kerja usaha Anda, bukan template pasaran.
-
-🌐 **Situs resmi: [ezqmind.com](https://ezqmind.com/)**
-💬 **Konsultasi via WhatsApp: [0819-1759-0410](https://wa.me/6281917590410)**
-
-
 ## Daftar Berbayar dan Gratis
 
 ### Berbayar (repo, akses privat sekali pakai)
@@ -27,6 +19,15 @@ aplikasi yang dibangun mengikuti cara kerja usaha Anda, bukan template pasaran.
 - Masuk panel EzQlab dan bertemu Paul di https://ezqmind.com/app/
 
 ---
+
+
+**EzQmind** membangun AI Website, agent AI, dan aplikasi custom untuk bisnis:
+aplikasi yang dibangun mengikuti cara kerja usaha Anda, bukan template pasaran.
+
+🌐 **Situs resmi: [ezqmind.com](https://ezqmind.com/)**
+💬 **Konsultasi via WhatsApp: [0819-1759-0410](https://wa.me/6281917590410)**
+
+
 
 ## EzQlab — Panel AI EzQmind
 
