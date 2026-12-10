@@ -29,8 +29,8 @@ Dua repo di atas dalam satu paket, bonus Ezqnomic dan SSG ringan.
 
 ### Ezqnomic — 32 Tool Bisnis
 
-Kumpulan 32 tool bisnis siap pakai di https://ezqmind.com/ezqlab/,
-gratis dipakai siapa saja.
+Kumpulan 32 tool bisnis siap pakai, gratis dipakai siapa saja:
+https://ezqmind.com/ezqlab/
 
 ### SSG Ringan
 
