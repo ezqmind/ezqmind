@@ -55,11 +55,6 @@ Aplikasi pencari calon pelanggan untuk tim sales dan marketing.
 - Trial **Rp150.000 / 3 hari**
 - Lanjutan **Rp1.750.000 / 30 hari**
 
-### CRMind — CRM Custom untuk Tim Sales
-CRM yang disesuaikan dengan alur penjualan perusahaan Anda.
-- Standard **Rp6.500.000** (maks. 10 user, DP 50%)
-- Customized **Rp9.900.000 – Rp12.900.000**
-- Enterprise mulai **Rp19.900.000**
 
 ## 16 Area Aplikasi yang Kami Bangun
 
