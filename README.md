@@ -31,8 +31,9 @@ bukan sekadar halaman statis.
 
 - **Toolchain APK dari HP** — bungkus web app jadi APK bertanda tangan,
   tanpa PC, tanpa Gradle, terbukti jadi: **Rp499.000**
-- **EzQ Bridge** — messenger privat bermerek sendiri, live + notifikasi:
-  **Rp499.000** — https://ezqmind.com/bridge/
+- **EzQ Bridge** — messenger privat bermerek sendiri, live + notifikasi,
+  berbayar **Rp499.000**: etalase khusus di
+  https://github.com/jerosikucing-cpu/ezq-bridge-app
 - **Middleware kuota atomik** — batas pemakaian yang tidak bocor saat
   request bersamaan, terbukti di uji paralel: **Rp299.000**
 - **Bundel toolchain + middleware: Rp649.000** (bonus Ezqnomic + SSG ringan)
