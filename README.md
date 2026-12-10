@@ -53,7 +53,7 @@ bukan sekadar halaman statis.
   tanpa PC, tanpa Gradle, terbukti jadi: **Rp499.000**
 - **EzQ Bridge** — messenger privat bermerek sendiri, live + notifikasi,
   berbayar **Rp499.000**: etalase khusus di
-  https://github.com/jerosikucing-cpu/ezq-bridge-app
+  https://github.com/ezqmind/ezq-bridge-app
 - **Middleware kuota atomik** — batas pemakaian yang tidak bocor saat
   request bersamaan, terbukti di uji paralel: **Rp299.000**
 - **Bundel toolchain + middleware: Rp649.000** (bonus Ezqnomic + SSG ringan)
