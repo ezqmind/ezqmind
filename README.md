@@ -65,8 +65,8 @@ diterima. Lisensi pemakaian proyek sendiri, dilarang menjual ulang.
 
 - **Hardening Header & TLS** sampai Mozilla Observatory A+: **Rp5.000.000**
 - **Audit keamanan** dengan scope dan izin tertulis: **mulai Rp5.000.000**
-  Bukti: infrastruktur kami sendiri sudah diuji pentest dan uji banjir
-  dan tetap berdiri.
+  Bukti: [dokumen pentest OWASP ZAP + uji banjir](bukti-pentest.md) —
+  infrastruktur kami sendiri sudah diuji dan tetap berdiri.
 
 ## Produk Siap Pakai
 
