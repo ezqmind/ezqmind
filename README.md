@@ -1,15 +1,51 @@
-# EzQmind — Aplikasi Custom untuk Bisnis Indonesia
+# EzQmind — AI Web, AI Agent Builder
 
-**EzQmind** adalah jasa pembuatan aplikasi custom untuk bisnis: aplikasi yang dibangun mengikuti cara kerja usaha Anda, bukan template pasaran.
+**EzQmind** membangun AI Website, agent AI, dan aplikasi custom untuk bisnis:
+aplikasi yang dibangun mengikuti cara kerja usaha Anda, bukan template pasaran.
 
 🌐 **Situs resmi: [ezqmind.com](https://ezqmind.com/)**
-💬 **Konsultasi gratis via WhatsApp: [0819-1759-0410](https://wa.me/6281917590410)**
+💬 **Konsultasi via WhatsApp: [0819-1759-0410](https://wa.me/6281917590410)**
 
 ---
 
-## 16 Area Aplikasi yang Kami Bangun
+## EzQlab — Panel AI EzQmind
 
-CRM • SaaS • Lead Generation • ERP • HRIS • POS / Kasir • Akuntansi • Inventory / Stok • E-commerce • LMS • CMS • Manajemen Proyek • Booking • Helpdesk • Marketing Automation • Fleet / Armada
+EzQlab adalah panel member EzQmind berisi fitur AI siap pakai.
+Masuk panel: https://ezqmind.com/app/
+
+- **EzQcode** — bangun web app satu berkas dari perintah teks
+- **EzQimage** — buat gambar dari teks
+- **EzQmotion** — buat animasi dari perintah teks
+- **EzQtell** — analisa dan konsultasi bisnis dengan AI
+- **Paul** — super agent AI by EzQmind, 14 keahlian dalam satu agent
+- **Ezqnomic** — 32 tool bisnis siap pakai, gratis: https://ezqmind.com/ezqlab/
+
+## AI Website
+
+Website yang memahami maksud pengunjung, menalar, memutuskan, dan bertindak —
+bukan sekadar halaman statis.
+
+- **Mulai Rp500.000** (jasa; domain dan hosting ditanggung pembeli)
+
+## Tools Siap Pakai (akses privat, sekali bayar)
+
+- **Toolchain APK dari HP** — bungkus web app jadi APK bertanda tangan,
+  tanpa PC, tanpa Gradle, terbukti jadi: **Rp499.000**
+- **EzQ Bridge** — messenger privat bermerek sendiri, live + notifikasi:
+  **Rp499.000** — https://ezqmind.com/bridge/
+- **Middleware kuota atomik** — batas pemakaian yang tidak bocor saat
+  request bersamaan, terbukti di uji paralel: **Rp299.000**
+- **Bundel toolchain + middleware: Rp649.000** (bonus Ezqnomic + SSG ringan)
+
+Pembayaran via QRIS/transfer; akses privat dibuka setelah bukti pembayaran
+diterima. Lisensi pemakaian proyek sendiri, dilarang menjual ulang.
+
+## Jasa Keamanan
+
+- **Hardening Header & TLS** sampai Mozilla Observatory A+: **Rp750.000**
+- **Audit keamanan** dengan scope dan izin tertulis: **mulai Rp5.000.000**
+  Bukti: infrastruktur kami sendiri sudah diuji pentest dan uji banjir
+  dan tetap berdiri.
 
 ## Produk Siap Pakai
 
@@ -18,39 +54,33 @@ Aplikasi pencari calon pelanggan untuk tim sales dan marketing.
 - Trial **Rp150.000 / 3 hari**
 - Lanjutan **Rp1.750.000 / 30 hari**
 
-### EzQ Laris Terus
-Aplikasi pendamping jualan online, sekali bayar tanpa langganan.
-- **Rp99.000 sekali bayar** — lisensi permanen 1 device
-
-### EzQbot — Karyawan AI (Pre-Order)
-Asisten AI yang menjawab pelanggan otomatis dari katalog dan brief bisnis Anda, 24 jam.
-- Status: pre-order — **konsultasi gratis** via WhatsApp
-
 ### CRMind — CRM Custom untuk Tim Sales
 CRM yang disesuaikan dengan alur penjualan perusahaan Anda.
 - Standard **Rp6.500.000** (maks. 10 user, DP 50%)
 - Customized **Rp9.900.000 – Rp12.900.000**
 - Enterprise mulai **Rp19.900.000**
 
-## Jasa Bikin Web
+## 16 Area Aplikasi yang Kami Bangun
 
-1. **Website Builder** — website bisnis baru dari nol
-2. **Redesign** — perombakan tampilan dan struktur website lama
-3. **Hardening** — penguatan keamanan website sampai standar terukur
-
-Harga jasa web disesuaikan dengan kebutuhan — tanya langsung via WhatsApp.
+CRM • SaaS • Lead Generation • ERP • HRIS • POS / Kasir • Akuntansi •
+Inventory / Stok • E-commerce • LMS • CMS • Manajemen Proyek • Booking •
+Helpdesk • Marketing Automation • Fleet / Armada
 
 ## Standar Keamanan Terukur
 
-Setiap website dan aplikasi yang kami serahkan melewati pengujian keamanan berlapis dengan skor terukur **140/100 (Mozilla Observatory A+)** dan SSL A+. Bukan sekadar janji aman — ada angkanya.
+Situs utama kami terukur **Mozilla Observatory A+ 145/100** (skor maksimum),
+**SSL Labs A+**, dan **VirusTotal 0/92**. Bukan sekadar janji aman — ada angkanya,
+bisa Anda periksa di https://ezqmind.com/references/
 
 ## Hubungi EzQmind
 
 - 🌐 Website: https://ezqmind.com/
 - 💬 WhatsApp: https://wa.me/6281917590410
-- 📸 Instagram: [@ezqmind](https://www.instagram.com/ezqmind)
-- 🧵 Threads: [@ezqmind](https://www.threads.net/@ezqmind)
+- 📸 Instagram: [@ezqmindagent](https://www.instagram.com/ezqmindagent)
+- 🧵 Threads: [@ezqmindagent](https://www.threads.net/@ezqmindagent)
 
 ---
 
-*EzQmind — jasa pembuatan aplikasi custom, aplikasi CRM, aplikasi kasir POS, aplikasi inventory, dan website bisnis untuk UMKM dan perusahaan di seluruh Indonesia.*
+*EzQmind — AI Web, AI Agent Builder: AI Website, agent AI, aplikasi custom,
+aplikasi CRM, aplikasi kasir POS, aplikasi inventory, dan website bisnis
+untuk perusahaan di seluruh Indonesia.*
