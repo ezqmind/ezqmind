@@ -21,6 +21,8 @@ Penjaga batas pemakaian yang tidak bocor saat request datang bersamaan:
 jatah 3 yang lolos persis 3, terbukti di uji paralel. Dipakai di panel
 EzQlab untuk cap harian member.
 
+Etalase khusus: https://github.com/ezqmind/ezq-kuota-atomik
+
 ### Bundel Toolchain + Middleware — Rp649.000
 
 Dua repo di atas dalam satu paket, bonus Ezqnomic dan SSG ringan.
@@ -32,9 +34,13 @@ Dua repo di atas dalam satu paket, bonus Ezqnomic dan SSG ringan.
 Kumpulan 32 tool bisnis siap pakai, gratis dipakai siapa saja:
 https://ezqmind.com/ezqlab/
 
+Etalase khusus: https://github.com/ezqmind/ezqnomic
+
 ### SSG Ringan
 
 Pembuat situs statis ringan, gratis sebagai bonus bundel atau AI Website.
+
+Etalase khusus: https://github.com/ezqmind/ezq-ssg
 
 ### Etalase GitHub Ini
 
