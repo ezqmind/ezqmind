@@ -17,7 +17,7 @@ aplikasi yang dibangun mengikuti cara kerja usaha Anda, bukan template pasaran.
 
 ### Berbayar (jasa/produk web)
 - AI Website — mulai **Rp500.000**
-- Hardening Header & TLS — **Rp750.000**
+- Hardening Header & TLS — **Rp5.000.000**
 - Audit keamanan — mulai **Rp5.000.000**
 - Leads Seeker — trial **Rp150.000/3 hari**, lanjutan **Rp1.750.000/30 hari**
 
@@ -63,7 +63,7 @@ diterima. Lisensi pemakaian proyek sendiri, dilarang menjual ulang.
 
 ## Jasa Keamanan
 
-- **Hardening Header & TLS** sampai Mozilla Observatory A+: **Rp750.000**
+- **Hardening Header & TLS** sampai Mozilla Observatory A+: **Rp5.000.000**
 - **Audit keamanan** dengan scope dan izin tertulis: **mulai Rp5.000.000**
   Bukti: infrastruktur kami sendiri sudah diuji pentest dan uji banjir
   dan tetap berdiri.
