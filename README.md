@@ -12,7 +12,7 @@ langsung dari HP, tanpa PC dan tanpa Gradle. Terbukti jadi pada EzQ Bridge.
 
 ### EzQ Bridge — Rp100.000
 
-Messenger privat bermerek sendiri, sudah live lengkap dengan notifikasi.
+Messenger AI bermerek sendiri: kanal chat dengan agent AI milik Anda, bukan chat antar orang. Sudah live lengkap dengan notifikasi.
 Etalase khusus: https://github.com/ezqmind/ezq-bridge-app
 
 ### Middleware Kuota Atomik — Rp299.000
