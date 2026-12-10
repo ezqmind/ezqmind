@@ -10,6 +10,8 @@
 Alat membungkus web app menjadi aplikasi Android (APK bertanda tangan)
 langsung dari HP, tanpa PC dan tanpa Gradle. Terbukti jadi pada EzQ Bridge.
 
+Etalase khusus: https://github.com/ezqmind/ezq-toolchain-apk
+
 ### EzQ Bridge — Rp100.000
 
 Messenger AI bermerek sendiri: kanal chat dengan agent AI milik Anda, bukan chat antar orang. Sudah live lengkap dengan notifikasi.
