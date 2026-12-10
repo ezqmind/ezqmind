@@ -6,6 +6,26 @@ aplikasi yang dibangun mengikuti cara kerja usaha Anda, bukan template pasaran.
 🌐 **Situs resmi: [ezqmind.com](https://ezqmind.com/)**
 💬 **Konsultasi via WhatsApp: [0819-1759-0410](https://wa.me/6281917590410)**
 
+
+## Daftar Berbayar dan Gratis
+
+### Berbayar (repo, akses privat sekali pakai)
+- Toolchain APK dari HP — **Rp499.000**
+- EzQ Bridge (live + notifikasi) — **Rp499.000**
+- Middleware kuota atomik — **Rp299.000**
+- Bundel toolchain + middleware — **Rp649.000**
+
+### Berbayar (jasa/produk web)
+- AI Website — mulai **Rp500.000**
+- Hardening Header & TLS — **Rp750.000**
+- Audit keamanan — mulai **Rp5.000.000**
+- Leads Seeker — trial **Rp150.000/3 hari**, lanjutan **Rp1.750.000/30 hari**
+
+### Gratis
+- Ezqnomic 32 tool bisnis
+- SSG ringan (bonus bundel/AI Website)
+- Masuk panel EzQlab dan bertemu Paul di https://ezqmind.com/app/
+
 ---
 
 ## EzQlab — Panel AI EzQmind
