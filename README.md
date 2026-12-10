@@ -5,10 +5,6 @@
 
 ## Repo yang Dijual
 
-Repo berbayar dibuka privat sekali pakai sesudah pembayaran QRIS/transfer
-diterima, lalu ditutup lagi. Lisensi untuk proyek sendiri, dilarang
-menjual ulang.
-
 ### Toolchain APK dari HP — Rp499.000
 
 Alat membungkus web app menjadi aplikasi Android (APK bertanda tangan)
