@@ -1,93 +1,84 @@
 # EzQmind — AI Web, AI Agent Builder
-## Daftar Berbayar dan Gratis
-
-### Berbayar (repo, akses privat sekali pakai)
-- Toolchain APK dari HP — **Rp499.000**
-- EzQ Bridge (live + notifikasi) — **Rp100.000**
-- Middleware kuota atomik — **Rp299.000**
-- Bundel toolchain + middleware — **Rp649.000**
-
-### Berbayar (jasa/produk web)
-- AI Website — mulai **Rp500.000**
-- Hardening Header & TLS — **Rp5.000.000**
-- Audit keamanan — mulai **Rp5.000.000**
-- Leads Seeker — trial **Rp150.000/3 hari**, lanjutan **Rp1.750.000/30 hari**
-
-### Gratis
-- Ezqnomic 32 tool bisnis
-- SSG ringan (bonus bundel/AI Website)
-- Masuk panel EzQlab dan bertemu Paul di https://ezqmind.com/app/
-
----
-
-
-**EzQmind** membangun AI Website, agent AI, dan aplikasi custom untuk bisnis:
-aplikasi yang dibangun mengikuti cara kerja usaha Anda, bukan template pasaran.
 
 🌐 **Situs resmi: [ezqmind.com](https://ezqmind.com/)**
 💬 **Konsultasi via WhatsApp: [0819-1759-0410](https://wa.me/6281917590410)**
 
+## Repo yang Dijual
 
+Repo berbayar dibuka privat sekali pakai sesudah pembayaran QRIS/transfer
+diterima, lalu ditutup lagi. Lisensi untuk proyek sendiri, dilarang
+menjual ulang.
 
-## EzQlab — Panel AI EzQmind
+### Toolchain APK dari HP — Rp499.000
 
-EzQlab adalah panel member EzQmind berisi fitur AI siap pakai.
-Masuk panel: https://ezqmind.com/app/
+Alat membungkus web app menjadi aplikasi Android (APK bertanda tangan)
+langsung dari HP, tanpa PC dan tanpa Gradle. Terbukti jadi pada EzQ Bridge.
 
-- **EzQcode** — bangun web app satu berkas dari perintah teks
-- **EzQimage** — buat gambar dari teks
-- **EzQmotion** — buat animasi dari perintah teks
-- **EzQtell** — analisa dan konsultasi bisnis dengan AI
-- **Paul** — super agent AI by EzQmind, 14 keahlian dalam satu agent
-- **Ezqnomic** — 32 tool bisnis siap pakai, gratis: https://ezqmind.com/ezqlab/
+### EzQ Bridge — Rp100.000
 
-## AI Website
+Messenger privat bermerek sendiri, sudah live lengkap dengan notifikasi.
+Etalase khusus: https://github.com/ezqmind/ezq-bridge-app
 
-Website yang memahami maksud pengunjung, menalar, memutuskan, dan bertindak —
-bukan sekadar halaman statis.
+### Middleware Kuota Atomik — Rp299.000
 
-- Jasa saja; domain dan hosting ditanggung pembeli
+Penjaga batas pemakaian yang tidak bocor saat request datang bersamaan:
+jatah 3 yang lolos persis 3, terbukti di uji paralel. Dipakai di panel
+EzQlab untuk cap harian member.
 
-## Tools Siap Pakai (akses privat, sekali bayar)
+### Bundel Toolchain + Middleware — Rp649.000
 
-- **Toolchain APK dari HP** — bungkus web app jadi APK bertanda tangan,
-  tanpa PC, tanpa Gradle, terbukti jadi
-- **EzQ Bridge** — messenger privat bermerek sendiri, live + notifikasi,
-  etalase khusus di
-  https://github.com/ezqmind/ezq-bridge-app
-- **Middleware kuota atomik** — batas pemakaian yang tidak bocor saat
-  request bersamaan, terbukti di uji paralel
-- **Bundel toolchain + middleware** (bonus Ezqnomic + SSG ringan)
+Dua repo di atas dalam satu paket, bonus Ezqnomic dan SSG ringan.
 
-Pembayaran via QRIS/transfer; akses privat dibuka setelah bukti pembayaran
-diterima. Lisensi pemakaian proyek sendiri, dilarang menjual ulang.
+## Repo Gratis
 
-## Jasa Keamanan
+### Ezqnomic — 32 Tool Bisnis
 
-- **Hardening Header & TLS** sampai Mozilla Observatory A+
-- **Audit keamanan** dengan scope dan izin tertulis
-  Bukti: [dokumen pentest OWASP ZAP + uji banjir](bukti-pentest.md) —
-  infrastruktur kami sendiri sudah diuji dan tetap berdiri.
+Kumpulan 32 tool bisnis siap pakai di https://ezqmind.com/ezqlab/,
+gratis dipakai siapa saja.
 
-## Produk Siap Pakai
+### SSG Ringan
 
-### Leads Seeker
+Pembuat situs statis ringan, gratis sebagai bonus bundel atau AI Website.
+
+### Etalase GitHub Ini
+
+Halaman yang sedang Anda baca: daftar produk, harga, dan bukti keamanan
+EzQmind, terbuka untuk publik.
+
+## Jasa
+
+### AI Website — mulai Rp500.000
+
+Website yang memahami maksud pengunjung, menalar, memutuskan, dan
+bertindak, bukan sekadar halaman statis. Harga jasa saja; domain dan
+hosting ditanggung pembeli.
+
+### Hardening Header & TLS — Rp5.000.000
+
+Penguatan keamanan website sampai terukur Mozilla Observatory A+.
+
+### Audit Keamanan — mulai Rp5.000.000
+
+Pemeriksaan keamanan dengan scope dan izin tertulis. Bukti kerja:
+[dokumen pentest OWASP ZAP + uji banjir](bukti-pentest.md) pada
+infrastruktur kami sendiri.
+
+### Leads Seeker — trial Rp150.000/3 hari, lanjutan Rp1.750.000/30 hari
+
 Aplikasi pencari calon pelanggan untuk tim sales dan marketing.
-- Trial 3 hari
-- Lanjutan 30 hari
 
+## EzQlab dan Paul
 
-## 16 Area Aplikasi yang Kami Bangun
-
-CRM • SaaS • Lead Generation • ERP • HRIS • POS / Kasir • Akuntansi •
-Inventory / Stok • E-commerce • LMS • CMS • Manajemen Proyek • Booking •
-Helpdesk • Marketing Automation • Fleet / Armada
+Panel member EzQmind di https://ezqmind.com/app/: EzQcode membangun web
+app dari perintah teks, EzQimage membuat gambar, EzQmotion membuat
+animasi, EzQtell menganalisa bisnis, dan Paul adalah super agent AI
+dengan 14 keahlian dalam satu agent. Masuk panel gratis.
 
 ## Standar Keamanan Terukur
 
-Situs utama kami terukur **Mozilla Observatory A+ 145/100** (skor maksimum),
-**SSL Labs A+**, dan **VirusTotal 0/92**. Bukan sekadar janji aman — ada angkanya,
-bisa Anda periksa di https://ezqmind.com/references/
+Situs utama kami terukur **Mozilla Observatory A+ 145/100**,
+**SSL Labs A+**, dan **VirusTotal 0/92**. Angkanya bisa diperiksa di
+https://ezqmind.com/references/
 
 ## Hubungi EzQmind
 
@@ -95,9 +86,3 @@ bisa Anda periksa di https://ezqmind.com/references/
 - 💬 WhatsApp: https://wa.me/6281917590410
 - 📸 Instagram: [@ezqmindagent](https://www.instagram.com/ezqmindagent)
 - 🧵 Threads: [@ezqmindagent](https://www.threads.net/@ezqmindagent)
-
----
-
-*EzQmind — AI Web, AI Agent Builder: AI Website, agent AI, aplikasi custom,
-aplikasi CRM, aplikasi kasir POS, aplikasi inventory, dan website bisnis
-untuk perusahaan di seluruh Indonesia.*
