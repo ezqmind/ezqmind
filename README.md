@@ -46,26 +46,26 @@ Masuk panel: https://ezqmind.com/app/
 Website yang memahami maksud pengunjung, menalar, memutuskan, dan bertindak —
 bukan sekadar halaman statis.
 
-- **Mulai Rp500.000** (jasa; domain dan hosting ditanggung pembeli)
+- Jasa saja; domain dan hosting ditanggung pembeli
 
 ## Tools Siap Pakai (akses privat, sekali bayar)
 
 - **Toolchain APK dari HP** — bungkus web app jadi APK bertanda tangan,
-  tanpa PC, tanpa Gradle, terbukti jadi: **Rp499.000**
+  tanpa PC, tanpa Gradle, terbukti jadi
 - **EzQ Bridge** — messenger privat bermerek sendiri, live + notifikasi,
-  berbayar **Rp100.000**: etalase khusus di
+  etalase khusus di
   https://github.com/ezqmind/ezq-bridge-app
 - **Middleware kuota atomik** — batas pemakaian yang tidak bocor saat
-  request bersamaan, terbukti di uji paralel: **Rp299.000**
-- **Bundel toolchain + middleware: Rp649.000** (bonus Ezqnomic + SSG ringan)
+  request bersamaan, terbukti di uji paralel
+- **Bundel toolchain + middleware** (bonus Ezqnomic + SSG ringan)
 
 Pembayaran via QRIS/transfer; akses privat dibuka setelah bukti pembayaran
 diterima. Lisensi pemakaian proyek sendiri, dilarang menjual ulang.
 
 ## Jasa Keamanan
 
-- **Hardening Header & TLS** sampai Mozilla Observatory A+: **Rp5.000.000**
-- **Audit keamanan** dengan scope dan izin tertulis: **mulai Rp5.000.000**
+- **Hardening Header & TLS** sampai Mozilla Observatory A+
+- **Audit keamanan** dengan scope dan izin tertulis
   Bukti: [dokumen pentest OWASP ZAP + uji banjir](bukti-pentest.md) —
   infrastruktur kami sendiri sudah diuji dan tetap berdiri.
 
@@ -73,8 +73,8 @@ diterima. Lisensi pemakaian proyek sendiri, dilarang menjual ulang.
 
 ### Leads Seeker
 Aplikasi pencari calon pelanggan untuk tim sales dan marketing.
-- Trial **Rp150.000 / 3 hari**
-- Lanjutan **Rp1.750.000 / 30 hari**
+- Trial 3 hari
+- Lanjutan 30 hari
 
 
 ## 16 Area Aplikasi yang Kami Bangun
