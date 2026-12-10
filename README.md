@@ -11,7 +11,7 @@ aplikasi yang dibangun mengikuti cara kerja usaha Anda, bukan template pasaran.
 
 ### Berbayar (repo, akses privat sekali pakai)
 - Toolchain APK dari HP — **Rp499.000**
-- EzQ Bridge (live + notifikasi) — **Rp499.000**
+- EzQ Bridge (live + notifikasi) — **Rp100.000**
 - Middleware kuota atomik — **Rp299.000**
 - Bundel toolchain + middleware — **Rp649.000**
 
@@ -52,7 +52,7 @@ bukan sekadar halaman statis.
 - **Toolchain APK dari HP** — bungkus web app jadi APK bertanda tangan,
   tanpa PC, tanpa Gradle, terbukti jadi: **Rp499.000**
 - **EzQ Bridge** — messenger privat bermerek sendiri, live + notifikasi,
-  berbayar **Rp499.000**: etalase khusus di
+  berbayar **Rp100.000**: etalase khusus di
   https://github.com/ezqmind/ezq-bridge-app
 - **Middleware kuota atomik** — batas pemakaian yang tidak bocor saat
   request bersamaan, terbukti di uji paralel: **Rp299.000**
